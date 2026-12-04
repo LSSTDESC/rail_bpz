@@ -28,7 +28,7 @@ from rail.estimation.estimator import CatEstimator
 from rail.utils.path_utils import RAILDIR
 
 
-default_offset_array = np.array([0.0, 0.0, 0.0, 0.0, 0.0, 0.0])
+default_offset_array = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
 
 
 class BPZlitePreEstimator(CatEstimator):
